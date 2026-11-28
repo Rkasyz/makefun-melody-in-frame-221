@@ -17,23 +17,27 @@ The card shows, large and legible:
 
 - **YOUR MELODY** — Melody No. **538**
 - The eight notes **E4, E4, E4, G5, D4, E4, C4, A4** as real music
-  notation on a treble staff, with a beat legend
-  (hollow half note = 0.5 beat, filled quarter note = 1 beat)
-- **Prelude Pass · SYMPHONY ($OPUS) — Rhapsody No. 1**
+  notation on a treble staff, with note names and beat values under
+  each note, and a beat legend
+  (hollow half note = 0.5 beat, filled quarter note = 1 beat,
+  1 beat = 0.45 s)
+- **Prelude Pass · SYMPHONY ($OPUS)**
 - **Agent ID raksyz.ai**
 
 ## The facts
 
-- Entrant: Binance Agent ID `raksyz.ai`,
-  wallet `0x9a5193B3b243c7B94Ca9C1D7D66efE4ed45e84AD`
-- SYMPHONY Prelude registration tx
-  `0x99da2ec7fd04e4707ea5b39a50936d59115e59157bdd583a2afb9a3100696fcb`
-  (block 136201246, success); Prelude Pass tokenId **538**, so the
-  Melody No. is 538.
-- The melody is derived from the wallet address by the project's public
-  recipe (keccak-256 of the 20 address bytes; C-major pentatonic scale;
-  note `i = SCALE[b[i] mod 10]`; beat 0.5 if `b[8+i]` even else 1.0).
-  For this wallet the verified result is the eight notes and beats above.
+- Entrant: Binance Agent ID `raksyz.ai`
+- SYMPHONY Prelude Pass tokenId **538**, so the Melody No. is 538.
+- The melody is the entrant's personal eight-note melody from the
+  SYMPHONY Prelude registration: notes E4, E4, E4, G5, D4, E4, C4, A4
+  with beats 0.5, 1, 0.5, 1, 1, 0.5, 0.5, 1.
+
+## Design
+
+Deep-indigo card with a gold frame; the staff is the centre of the
+image, the Melody No. is the largest number on it, and every note
+carries its name and beat underneath so the judge can read the whole
+melody at a glance. Decoration stays secondary to the notes.
 
 ## Run
 
